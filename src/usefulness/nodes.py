@@ -9,6 +9,7 @@ from .get_int_from_array import GetIntFromJSONArray
 from .get_string_from_array import GetStringFromJSONArray
 from .get_string_from_json_dict import GetStringFromJSONDict
 from .grayscale_color import GrayscaleColorImage
+from .image_difference_mask import ImageDifferenceMask
 from .load_audio_abs import LoadAudioFromAbs
 from .load_audio_single import LoadSingleAudioFromAbs
 from .load_images_abs import LoadImagesFromAbs
@@ -41,6 +42,7 @@ NODE_CLASS_MAPPINGS = {
     "UFNGetStringFromJSONDict": GetStringFromJSONDict,
     "UFNGradualColorMix": GradualColorMix,
     "UFNGrayscaleColorImage": GrayscaleColorImage,
+    "UFNImageDifferenceMask": ImageDifferenceMask,
     "UFNLatentSelector": LatentSelector,
     "UFNLoadAudioFromAbsolutePath": LoadAudioFromAbs,
     "UFNLoadImagesFromAbsolutePath": LoadImagesFromAbs,
@@ -73,6 +75,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "UFNGetStringFromJSONDict": "UFN Get String from JSON Dict",
     "UFNGradualColorMix": "UFN Gradual Color Mix",
     "UFNGrayscaleColorImage": "UFN Grayscale Color Image",
+    "UFNImageDifferenceMask": "UFN Image Difference Mask",
     "UFNLatentSelector": "UFN Latent Selector",
     "UFNLoadAudioFromAbsolutePath": "UFN Load Audio (Absolute Path)",
     "UFNLoadImagesFromAbsolutePath": "UFN Load Images (Absolute Path)",
