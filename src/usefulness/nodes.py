@@ -4,6 +4,7 @@ from .array_to_json_dict import ArrayToJSONDict
 from .color_mix import GradualColorMix
 from .concat_json_array import ConcatJSONArray
 from .concat_latent import ContatenatedLatent
+from .extract_image_palette import ExtractImagePalette
 from .get_float_from_array import GetFloatFromJSONArray
 from .get_int_from_array import GetIntFromJSONArray
 from .get_string_from_array import GetStringFromJSONArray
@@ -36,6 +37,7 @@ NODE_CLASS_MAPPINGS = {
     "UFNArrayToJSONDict": ArrayToJSONDict,
     "UFNConcatJSONArray": ConcatJSONArray,
     "UFNConcatLatent": ContatenatedLatent,
+    "UFNExtractImagePalette": ExtractImagePalette,
     "UFNGetFloatFromJSONArray": GetFloatFromJSONArray,
     "UFNGetIntFromJSONArray": GetIntFromJSONArray,
     "UFNGetStringFromJSONArray": GetStringFromJSONArray,
@@ -69,6 +71,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "UFNArrayToJSONDict": "UFN Array to JSON Dict",
     "UFNConcatJSONArray": "UFN Concatenate JSON Arrays",
     "UFNConcatLatent": "UFN Concatenate Latent",
+    "UFNExtractImagePalette": "UFN Extract Image Palette",
     "UFNGetFloatFromJSONArray": "UFN Get Float from JSON Array",
     "UFNGetIntFromJSONArray": "UFN Get Int from JSON Array",
     "UFNGetStringFromJSONArray": "UFN Get String from JSON Array",
