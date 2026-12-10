@@ -7,13 +7,13 @@ class MiniMaxH3AddLatentGuide:
     def INPUT_TYPES(cls):
         return {
             "required": {
-                "positive": ("CONDITIONING"),
-                "target_latent": ("LATENT"),
+                "positive": ("CONDITIONING",),
+                "target_latent": ("LATENT",),
                 "frame_idx": ("INT", {"default": 0, "min": -99999, "max": 99999, "step": 1}),
             },
             "optional": {
-                "image_latent": ("LATENT"),
-                "audio_latent": ("LATENT"),
+                "image_latent": ("LATENT",),
+                "audio_latent": ("LATENT",),
             }
         }
 
