@@ -17,6 +17,7 @@ from .load_images_abs import LoadImagesFromAbs
 from .load_latent_abs import LoadLatentFromAbs
 from .load_string_abs import LoadStringFromAbs
 from .merge_audio_with_transition import MergeAudioWithTransition
+from .mmh3.mmh3_latent_guide import MiniMaxH3AddLatentGuide
 from .normalize_mask_value import NormalizeMaskValue
 from .parse_json_array import ParseJSONArray
 from .resample_audio import ResampleAudio
@@ -52,6 +53,7 @@ NODE_CLASS_MAPPINGS = {
     "UFNLoadSingleAudioFromAbsolutePath": LoadSingleAudioFromAbs,
     "UFNLoadStringFromAbsolutePath": LoadStringFromAbs,
     "UFNMergeAudioWithTransition": MergeAudioWithTransition,
+    "UFNMiniMaxH3AddLatentGuide": MiniMaxH3AddLatentGuide,
     "UFNNormalizeMaskValue": NormalizeMaskValue,
     "UFNParseJSONArray": ParseJSONArray,
     "UFNResampleAudio": ResampleAudio,
@@ -86,6 +88,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "UFNLoadSingleAudioFromAbsolutePath": "UFN Load Single Audio (Absolute Path)",
     "UFNLoadStringFromAbsolutePath": "UFN Load String (Absolute Path)",
     "UFNMergeAudioWithTransition": "UFN Merge Audio with Transition",
+    "UFNMiniMaxH3AddLatentGuide": "UFN MiniMax H3 Add Latent Guide",
     "UFNNormalizeMaskValue": "UFN Normalize Mask Value",
     "UFNParseJSONArray": "UFN Parse JSON Array",
     "UFNResampleAudio": "UFN Resample Audio",
