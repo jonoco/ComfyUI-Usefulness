@@ -7,7 +7,7 @@ class MiniMaxH3AddLatentGuide(io.ComfyNode):
     @classmethod
     def define_schema(cls):
         return io.Schema(
-            node_id="MiniMaxH3AddGuide",
+            node_id="MiniMaxH3AddLatentGuide",
             display_name="Add Guide for MiniMax H3",
             category="model/conditioning/minimax",
             description="Anchor an image, a short clip, audio, or a clip with its soundtrack at any frame of a MiniMax H3 video. Chain several nodes to anchor several frames.",
@@ -27,9 +27,9 @@ class MiniMaxH3AddLatentGuide(io.ComfyNode):
     def execute(cls, positive, target_latent, frame_idx, image_latent=None, audio_latent=None) -> io.NodeOutput:
         samples = target_latent["samples"]
         if not samples.is_nested or len(samples.tensors) != 2 or samples.tensors[0].ndim != 5 or samples.tensors[0].shape[1] != 24:
-            raise ValueError("MiniMaxH3AddGuide expects a MiniMax H3 AV latent")
+            raise ValueError("MiniMaxH3AddLatentGuide expects a MiniMax H3 AV latent")
         if image_latent is None and audio_latent is None:
-            raise ValueError("MiniMaxH3AddGuide needs an image or an audio to anchor")
+            raise ValueError("MiniMaxH3AddLatentGuide needs an image or an audio to anchor")
 
         keyframe = {"resolved_frame_index": frame_idx}
         if image_latent is not None:
