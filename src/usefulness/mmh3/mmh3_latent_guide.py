@@ -33,10 +33,10 @@ class MiniMaxH3AddLatentGuide:
 
         keyframe = {"resolved_frame_index": frame_idx}
         if image_latent_copy is not None:
-            keyframe["latent"] = image_latent_copy
+            keyframe["latent"] = image_latent_copy["samples"]
 
         if audio_latent_copy is not None:
-            keyframe["audio_latent"] = audio_latent_copy
+            keyframe["audio_latent"] = audio_latent_copy["samples"]
 
         keyframes = list(positive[0][1].get("minimax_keyframes", []))
         keyframes.append(keyframe)
